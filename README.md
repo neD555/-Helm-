@@ -1,4 +1,4 @@
-<img width="632" height="473" alt="дз2(3)" src="https://github.com/user-attachments/assets/73c33609-4659-4780-a3d1-eedf01e12be4" /><img width="635" height="604" alt="дз2(2)" src="https://github.com/user-attachments/assets/b9ad51cf-277b-40e7-8e55-ceef5b5f79df" />### Домашнее задание к занятию «Helm»
+### Домашнее задание к занятию «Helm»
 ### Задание 1. Подготовить Helm-чарт для приложения
 
 1.Необходимо упаковать приложение в чарт для деплоя в разные окружения.
